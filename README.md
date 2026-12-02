@@ -36,7 +36,6 @@ Name: Shravani Ranjeet Kalapure
 Role: Final-Year B.Tech Computer Engineering Student
 Institute: Pimpri Chinchwad College of Engineering (PCCOE)
 Specialization: Generative AI (Minor) 
-Focus: AI/ML systems, scalable full-stack applications, product engineering
 ```
 
 I'm a final-year Computer Engineering student with a minor in **Generative AI**, focused on building
