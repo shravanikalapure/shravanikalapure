@@ -235,18 +235,6 @@ Delivered production deployment and hosting support for two live client websites
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/shravanikalapure/shravanikalapure/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-> ⚠️ Snake animation requires a one-time GitHub Actions workflow set up on your profile repo to generate `github-contribution-grid-snake-dark.svg`.
-
----
-
 ## 🎯 Current Focus
 
 ```yaml
