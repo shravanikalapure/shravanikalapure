@@ -225,16 +225,6 @@ Delivered production deployment and hosting support for two live client websites
 ---
 
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shravanikalapure&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a855f7&line=8a2be2&point=c9d1d9" width="100%"/>
-
-</div>
-
----
-
 ## 🎯 Current Focus
 
 ```yaml
