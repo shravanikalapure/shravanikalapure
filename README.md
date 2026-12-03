@@ -120,29 +120,6 @@ Delivered production deployment and hosting support for two live client websites
 
 ---
 
-
-## 🎯 Current Focus
-
-```yaml
-Learning:
-  - Advanced Generative AI concepts & LLM applications
-  - System design for scalable full-stack architectures
-
-Building:
-  - AI-powered full-stack products with production-grade documentation
-
-Exploring:
-  - Applied NLP & computer vision use cases
-  - Cloud deployment workflows
-
-Open To:
-  - Internships
-  - Full-Time Software/AI Engineering Roles
-  - Freelance Projects
-```
-
----
-
 ## 📬 Connect With Me
 
 <div align="center">
